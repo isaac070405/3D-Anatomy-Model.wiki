@@ -1,20 +1,4 @@
-<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Known gaps and unclear areas</title>
-<style>
-  body{font:16px/1.55 Georgia,"Times New Roman",serif;color:#2d2a24;background:#f4f1ea;margin:0}
-  main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
-  h1{font-size:28px;margin:0 0 4px}
-  h2{font-size:19px;margin:30px 0 6px;border-top:1px solid #d8d2c4;padding-top:16px}
-  p.lede{color:#5c5547;margin:0 0 8px}
-  ul{margin:6px 0 0;padding-left:20px}
-  li{margin:5px 0}
-  code{font-size:.92em;background:#ebe6da;padding:1px 4px;border-radius:3px}
-  a{color:#8a5a12}
-</style>
 </head>
 <body>
 <main>
